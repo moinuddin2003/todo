@@ -4,42 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo List</title>
-
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" />
     <link rel="stylesheet" href="output.css" />
     <script src="./script.js" defer></script>
   </head>
   <body>
-    <main
-      class="flex flex-col items-center justify-center min-h-screen bg-gray-100"
-    >
-      <div class="heading">
-        <h1 class="text-3xl font-bold">Your To Do</h1>
+    <main class="flex flex-col items-center justify-center min-h-screen bg-gray-100">
+      <div class="w-96">
+        <h1 class="text-3xl font-bold mb-6">Your To Do</h1>
+        <div class="flex items-center gap-2 mb-4">
+          <input type="text" placeholder="Add new task" id="addNewTask" class="border-b border-gray-400 bg-transparent outline-none flex-1 py-1" />
+          <button id="addIcon" class="bg-gray-800 text-white rounded-lg w-8 h-8 flex items-center justify-center">+</button>
+        </div>
+        <ul id="taskList"></ul>
+        <p id="remaining" class="font-bold italic mt-4"></p>
+        <p id="quotes" class="text-sm italic text-gray-500 mt-2"></p>
       </div>
-      <div class="input">
-        <input type="text" name="" placeholder="Add New Task" id="addNewTask" />
-        <i class="fa-solid fa-square-plus"></i>
-      </div>
-      <div class="ul">
-        <ul>
-          <li>
-            <i class="fa-solid fa-pen-to-square"></i>
-            <i class="fa-solid fa-x"></i>
-          </li>
-        </ul>
-      </div>
-      <div class="remaining">
-        <p>Your remaining todos:</p>
-      </div>
-
-      <div class="quotes"></div>
     </main>
   </body>
 </html>
